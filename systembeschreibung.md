@@ -129,7 +129,8 @@ Die Ausgangslage beschreibt ausserdem nicht, wie viele Düsen D1 umfasst und was
 
 ## Weiterführende Dokumente
 
-- Vorfallberichte mit Auszügen aus dem Geräteprotokoll: Ordner `berichte/` (noch keine Einträge)
+- Vorfallberichte mit Auszügen aus dem Geräteprotokoll, Ordner `berichte/`:
+  - [Vorfall 01 – Bewässerung nach Regen](berichte/vorfall-01.md) (20. Oktober 2026)
 - Architekturentscheide zu Änderungen der Steuerung: Ordner `entscheidungen/` (noch keine Einträge)
 
 ## Quelle

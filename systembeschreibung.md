@@ -71,8 +71,17 @@ Die Bewässerung verfolgt zwei Ziele, die gegeneinander abgewogen werden müssen
 
 Für alle Läufe, automatisch wie manuell, gilt derselbe Weg:
 
-```text
-Wasseranschluss 1 (W1)  →  Ventil 1 (V1)  →  Düsengruppe 1 (D1)  →  Substrat in Wurzelnähe
+```mermaid
+flowchart LR
+ W[Wasseranschluss]
+ V[Ventil]
+ D[Düsengruppe]
+ P[Planzen]
+ W-->V
+ V-->D
+ D-->P
+ 
+ %% Wasseranschluss 1 (W1)  →  Ventil 1 (V1)  →  Düsengruppe 1 (D1)  →  Substrat in Wurzelnähe
 ```
 
 Die Düsen sprühen auf das Substrat nahe den Wurzeln. Sie sind so angeordnet, dass die Blätter nicht gezielt benetzt werden.
